@@ -1,0 +1,108 @@
+.logo{
+    display: flex;
+    background-color:#2c2621;
+    margin : 10px;
+    justify-content: space-between;
+}
+.nav_links,
+a{
+    display: inline-block;
+    padding :5px;
+    margin : 10px;
+    margin-top: 25px;
+    margin-right : 25px;
+    color : #C8A86A;
+    text-decoration: none;
+    color : #dfcbb5;
+}
+a:hover{
+    color : #C8A86A;
+    background-color: #2c2621;
+    border-radius: 5px;
+    transform: scale(1.1);
+    transition: all 0.3s ease;
+}
+.pic1{
+
+}
+.pic1:hover{
+    transform: scale(1.1);
+    transition: all 0.3s ease;
+
+}
+.products{
+    
+    
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 50px;
+    color: #2c2621;
+    background-color: #C8A86A;
+    padding : 20px 1190px 20px 20px;
+}
+.product1,
+.product2,
+.product3,
+.product4,
+.product5,
+.product6,
+.product7,
+.product8,
+.product9,
+.product10{
+    display: inline-block;
+    margin : 5px;
+    background-color: #C8A86A;
+    padding : 10px;
+    border-radius: 5px;
+    padding-top: 20px;
+    padding-left: 20px;
+}
+body{
+    background-color:#2c2621;
+}
+.product1:hover,
+.product2:hover,
+.product3:hover,
+.product4:hover,
+.product5:hover,
+.product6:hover,
+.product7:hover,
+.product8:hover,
+.product9:hover,
+.product10:hover {
+    transform: scale(1.1);
+    transition: all 0.7s ease;
+}
+.product_name{
+    
+    color: #2c2621;
+}
+.buy{
+    padding : 5px;
+    background-color:#000000;
+    color: white;
+    border-radius: 15px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.buy:hover{
+    background-color: #C8A86A;
+    color : #ffffff;
+    transform: scale(1.1);
+    transition: all 0.3s ease;
+
+}
+.add_to_cart{
+    padding : 5px;
+    background-color:#000000;
+    color: white;
+    border-radius: 15px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.add_to_cart:hover{
+    background-color: #C8A86A;
+    color : #ffffff;
+    transform: scale(1.1);
+    transition: all 0.3s ease;
+}
